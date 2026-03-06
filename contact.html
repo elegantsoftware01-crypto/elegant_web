@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ELEGANT Premium Software</title>
+    <meta name="description"
+        content="Get in touch with ELEGANT. Our senior engineers are ready to provide free technical consultation for your next project. Reach us via email, phone, or visit our office.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="index.html" class="logo">
+            <img src="assets/logo.jpeg" alt="ELEGANT Logo" class="logo-img">
+            <div class="logo-text">ELEGANT</div>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" id="ai-help-btn" style="color: var(--primary); font-weight: 700;"><i class="fas fa-robot"
+                        style="margin-right: 5px;"></i> AI Help</a></li>
+        </ul>
+
+        <div style="display: flex; align-items: center;">
+            <a href="contact.html" class="cta-btn">Get Started</a>
+            <button class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+
+        <div class="mobile-menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="blob blob-1"></div>
+        <div class="container">
+            <span class="hero-tagline fade-up">Get in Touch</span>
+            <h1 class="fade-up">Let's Build Something <span>Amazing</span> Together</h1>
+            <p class="fade-up">Have a project in mind or need technical advice? Our team of senior engineers is ready to
+                help you navigate your digital journey.</p>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="container" style="padding-bottom: 80px;">
+        <div class="features-grid" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="contact-card-info fade-up">
+                <div class="contact-icon-circle"><i class="fas fa-paper-plane"></i></div>
+                <h4>Email Us</h4>
+                <p style="color: var(--text-muted);">hello@elegant.com</p>
+                <p style="color: var(--text-muted);">support@elegant.com</p>
+            </div>
+            <div class="contact-card-info fade-up">
+                <div class="contact-icon-circle"><i class="fas fa-phone-alt"></i></div>
+                <h4>Call Us</h4>
+                <p style="color: var(--text-muted);">+94 112 345 678</p>
+                <p style="color: var(--text-muted);">+94 777 555 444</p>
+            </div>
+            <div class="contact-card-info fade-up">
+                <div class="contact-icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                <h4>Visit Us</h4>
+                <p style="color: var(--text-muted);">ELEGANT Tower, 123 Tech Ave,</p>
+                <p style="color: var(--text-muted);">Colombo 07, Sri Lanka</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map Placeholders -->
+    <section class="contact-section container">
+        <div class="contact-grid">
+            <div class="contact-form-container fade-up"
+                style="background: white; padding: 4rem; border-radius: 30px; box-shadow: var(--card-shadow); border: 1px solid var(--border);">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Send a <span>Message</span></h2>
+                <form action="#" class="contact-form">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label
+                                style="font-weight: 700; margin-bottom: 10px; display: block; font-size: 0.85rem;">YOUR
+                                NAME</label>
+                            <input type="text" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label
+                                style="font-weight: 700; margin-bottom: 10px; display: block; font-size: 0.85rem;">EMAIL
+                                ADDRESS</label>
+                            <input type="email" placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label
+                            style="font-weight: 700; margin-bottom: 10px; display: block; font-size: 0.85rem;">SUBJECT</label>
+                        <input type="text" placeholder="Project Inquiry / Feedback">
+                    </div>
+                    <div class="form-group">
+                        <label
+                            style="font-weight: 700; margin-bottom: 10px; display: block; font-size: 0.85rem;">MESSAGE</label>
+                        <textarea rows="6" placeholder="Tell us about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="cta-btn" style="width: 100%; padding: 1.2rem; margin-top: 1rem;">Send
+                        Message <i class="fas fa-paper-plane" style="margin-left: 10px;"></i></button>
+                </form>
+            </div>
+
+            <div class="contact-sidebar fade-up">
+                <div class="glass-card" style="padding: 3rem; text-align: left; background: var(--primary-light);">
+                    <h3 style="margin-bottom: 1.5rem;">Why <span>Collaborate</span> with Us?</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 1.5rem; display: flex; gap: 15px;"><i class="fas fa-check-circle"
+                                style="color: var(--accent); font-size: 1.2rem;"></i> Free technical consultation</li>
+                        <li style="margin-bottom: 1.5rem; display: flex; gap: 15px;"><i class="fas fa-check-circle"
+                                style="color: var(--accent); font-size: 1.2rem;"></i> Transparent project roadmaps</li>
+                        <li style="margin-bottom: 1.5rem; display: flex; gap: 15px;"><i class="fas fa-check-circle"
+                                style="color: var(--accent); font-size: 1.2rem;"></i> Competitive pricing for premium
+                            quality</li>
+                        <li style="margin-bottom: 1.5rem; display: flex; gap: 15px;"><i class="fas fa-check-circle"
+                                style="color: var(--accent); font-size: 1.2rem;"></i> Lifetime technical support</li>
+                    </ul>
+                    <div
+                        style="margin-top: 3rem; border-top: 1px dashed var(--primary); padding-top: 2rem; opacity: 0.6;">
+                        <p>Response guaranteed within <b>12 business hours</b>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section container">
+        <span class="section-tag">Common Queries</span>
+        <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+
+        <div class="faq-grid fade-up">
+            <div class="faq-item">
+                <div class="faq-question">What is your development timeline? <i class="fas fa-plus"></i></div>
+                <div class="faq-answer">Usually, for small web projects, it takes 2-4 weeks. Large scale enterprise
+                    solutions take 3-6 months based on complexity.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you provide source code? <i class="fas fa-plus"></i></div>
+                <div class="faq-answer">Absolutely. We provide the full source code once the final payment is settled
+                    and ownership is transferred.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can you help with app store submissions? <i class="fas fa-plus"></i></div>
+                <div class="faq-answer">Yes, we handle the entire process from design to submitting your apps to Apple
+                    App Store and Google Play Store.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What payment methods do you accept? <i class="fas fa-plus"></i></div>
+                <div class="faq-answer">We accept bank transfers, credit/debit cards, and common local payment gateways
+                    in Sri Lanka.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/logo.jpeg" alt="ELEGANT Logo" class="logo-img">
+                        <div class="logo-text">ELEGANT</div>
+                    </a>
+                    <p>We are a forward-thinking software company building world-class digital products and providing
+                        top-tier technical solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="service.html">Our Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="service.html">Web Development</a></li>
+                        <li><a href="service.html">Mobile Apps</a></li>
+                        <li><a href="service.html">POS Systems</a></li>
+                        <li><a href="service.html">E-Commerce</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p style="color: #94a3b8; margin-bottom: 20px;">Subscribe to get latest updates and news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 ELEGANT. All rights reserved.</p>
+                <div class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    <i class="fas fa-chevron-up"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot UI -->
+    <div id="ai-chat-window" class="chat-window">
+        <div class="chat-header">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <div class="bot-icon"><i class="fas fa-robot"></i></div>
+                <div>
+                    <h5 style="margin: 0; color: white;"><span class="bot-status-dot"></span>ELEGANT Assistant</h5>
+                    <small style="color: rgba(255,255,255,0.7);">Online - AI Support</small>
+                </div>
+            </div>
+            <button id="close-chat"
+                style="background: none; border: none; color: white; cursor: pointer; font-size: 1.2rem;">&times;</button>
+        </div>
+        <div class="chat-body" id="chat-messages">
+            <div class="bot-bubble">Hello! I'm your ELEGANT assistant. How can I help you with our services today?</div>
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Ask about services, pricing, or company...">
+            <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple FAQ Toggle (duplicated here for static version if needed, though script.js should handle it if updated)
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.addEventListener('click', () => {
+                item.classList.toggle('active');
+                const icon = item.querySelector('i');
+                if (icon) {
+                    icon.classList.toggle('fa-plus');
+                    icon.classList.toggle('fa-minus');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

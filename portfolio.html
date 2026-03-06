@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | ELEGANT Premium Software</title>
+    <meta name="description"
+        content="Explore ELEGANT's portfolio of premium digital masterpieces. From E-Commerce platforms to Healthcare CMS and financial ERP systems.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="index.html" class="logo">
+            <img src="assets/logo.jpeg" alt="ELEGANT Logo" class="logo-img">
+            <div class="logo-text">ELEGANT</div>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" id="ai-help-btn" style="color: var(--primary); font-weight: 700;"><i class="fas fa-robot"
+                        style="margin-right: 5px;"></i> AI Help</a></li>
+        </ul>
+
+        <div style="display: flex; align-items: center;">
+            <a href="contact.html" class="cta-btn">Get Started</a>
+            <button class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+
+        <div class="mobile-menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="blob blob-1"></div>
+        <div class="container">
+            <span class="hero-tagline fade-up">Our Portfolio</span>
+            <h1 class="fade-up">Showcasing Our <span>Masterpieces</span></h1>
+            <p class="fade-up">A collection of premium software products and digital experiences crafted for our clients
+                over the last 3 years.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Filters -->
+    <div class="container">
+        <div class="portfolio-filters fade-up">
+            <button class="filter-btn active">All Projects</button>
+            <button class="filter-btn">Web Apps</button>
+            <button class="filter-btn">Mobile Apps</button>
+            <button class="filter-btn">POS Systems</button>
+        </div>
+    </div>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid container">
+        <div class="portfolio-item fade-up">
+            <div class="portfolio-img"><img src="assets/ecommerce.png" alt="MegaStore Pro"></div>
+            <div class="portfolio-info">
+                <span>Web App</span>
+                <h4>MegaStore Pro</h4>
+                <p>A multi-vendor e-commerce platform with real-time inventory and global payment integration.</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item fade-up">
+            <div class="portfolio-img"><img src="assets/healthcare.png" alt="HealthSync CMS"></div>
+            <div class="portfolio-info">
+                <span>Web App</span>
+                <h4>HealthSync CMS</h4>
+                <p>A comprehensive patient management system for hospitals with automated scheduling and records.</p>
+            </div>
+        </div>
+
+        <div class="portfolio-item fade-up">
+            <div class="portfolio-img"><img src="assets/finance.png" alt="FinTrack ERP"></div>
+            <div class="portfolio-info">
+                <span>Web App</span>
+                <h4>FinTrack ERP</h4>
+                <p>Advanced enterprise resource planning tool specialized for financial firms and accounting branches.
+                </p>
+            </div>
+        </div>
+
+        <div class="portfolio-item fade-up">
+            <div class="portfolio-img"><img src="assets/hospitality.png" alt="DineEase POS"></div>
+            <div class="portfolio-info">
+                <span>POS System</span>
+                <h4>DineEase POS</h4>
+                <p>Modern restaurant POS system with QR-code ordering and kitchen display management.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section style="padding: 100px 0;">
+        <div class="container">
+            <div class="glass-card fade-up" style="padding: 5rem;">
+                <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">Have a <span>Project</span> in Mind?</h2>
+                <p style="margin-bottom: 2.5rem; max-width: 600px; margin-left: auto; margin-right: auto;">Let's turn
+                    your ideas into a digital masterpiece. Our expert engineers are ready to build your next big thing.
+                </p>
+                <a href="contact.html" class="cta-btn">Start a Conversation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/logo.jpeg" alt="ELEGANT Logo" class="logo-img">
+                        <div class="logo-text">ELEGANT</div>
+                    </a>
+                    <p>We are a forward-thinking software company building world-class digital products and providing
+                        top-tier technical solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="service.html">Our Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="service.html">Web Development</a></li>
+                        <li><a href="service.html">Mobile Apps</a></li>
+                        <li><a href="service.html">POS Systems</a></li>
+                        <li><a href="service.html">E-Commerce</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p style="color: #94a3b8; margin-bottom: 20px;">Subscribe to get latest updates and news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 ELEGANT. All rights reserved.</p>
+                <div class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    <i class="fas fa-chevron-up"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot UI -->
+    <div id="ai-chat-window" class="chat-window">
+        <div class="chat-header">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <div class="bot-icon"><i class="fas fa-robot"></i></div>
+                <div>
+                    <h5 style="margin: 0; color: white;"><span class="bot-status-dot"></span>ELEGANT Assistant</h5>
+                    <small style="color: rgba(255,255,255,0.7);">Online - AI Support</small>
+                </div>
+            </div>
+            <button id="close-chat"
+                style="background: none; border: none; color: white; cursor: pointer; font-size: 1.2rem;">&times;</button>
+        </div>
+        <div class="chat-body" id="chat-messages">
+            <div class="bot-bubble">Hello! I'm your ELEGANT assistant. How can I help you with our services today?</div>
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Ask about services, pricing, or company...">
+            <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

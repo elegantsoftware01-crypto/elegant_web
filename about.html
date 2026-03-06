@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ELEGANT Premium Software</title>
+    <meta name="description"
+        content="Learn about ELEGANT - Our 3-year journey in software innovation, our vision, mission, and the expert engineers behind our success.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="index.html" class="logo">
+            <img src="assets/logo.jpeg" alt="ELEGANT Logo" class="logo-img">
+            <div class="logo-text">ELEGANT</div>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" id="ai-help-btn" style="color: var(--primary); font-weight: 700;"><i class="fas fa-robot"
+                        style="margin-right: 5px;"></i> AI Help</a></li>
+        </ul>
+
+        <div style="display: flex; align-items: center;">
+            <a href="contact.html" class="cta-btn">Get Started</a>
+            <button class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+
+        <div class="mobile-menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="blob blob-1"></div>
+        <div class="container">
+            <span class="hero-tagline fade-up">Our Journey</span>
+            <h1 class="fade-up">Building <span>Digital</span> Excellence Since 2021</h1>
+            <p class="fade-up">Celebrating 3 years of innovation, quality, and commitment to transforming businesses
+                through technology.</p>
+        </div>
+    </section>
+
+    <!-- Company Overview & Stats -->
+    <section class="about-section container">
+        <div class="about-grid">
+            <div class="about-text fade-up">
+                <span class="section-tag" style="text-align: left;">Who We Are</span>
+                <h2 style="font-size: 3rem; margin-bottom: 2rem;">A Legacy of <span>3 Years</span> in Software
+                    Innovation</h2>
+                <p>ELEGANT was founded three years ago with a single vision: to bridge the gap between complex business
+                    needs and elegant software solutions. Over the past 3 years, we have grown from a small passionate
+                    team to a reputable software house in Sri Lanka.</p>
+                <p style="margin-top: 1rem;">Our success is built on a foundation of trust, technical prowess, and a
+                    deep understanding of our clients' goals. We don't just write code; we engineer success stories.</p>
+
+                <div class="stats-grid" style="margin-top: 4rem;">
+                    <div class="stat-item">
+                        <h3>3+</h3>
+                        <p>Years of Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Premium Projects</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image fade-up">
+                <div class="glass-card" style="padding: 4rem; text-align: left; position: relative; overflow: hidden;">
+                    <div class="blob blob-2" style="width: 150px; height: 150px; opacity: 0.2;"></div>
+                    <div class="service-icon"><i class="fas fa-microchip"></i></div>
+                    <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Experience You Can Trust</h3>
+                    <p>Our team consists of senior software engineers and creative designers with extensive industry
+                        experience. We bring collective wisdom to every line of code we write.</p>
+                    <div style="margin-top: 2rem; display: flex; gap: 10px;">
+                        <span
+                            style="background: var(--primary-light); color: var(--primary); padding: 5px 15px; border-radius: 50px; font-size: 0.8rem; font-weight: 600;">PHP
+                            Expert</span>
+                        <span
+                            style="background: var(--primary-light); color: var(--primary); padding: 5px 15px; border-radius: 50px; font-size: 0.8rem; font-weight: 600;">UI/UX
+                            Pros</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section style="padding: 120px 0; background: #0f172a; color: white; position: relative; overflow: hidden;">
+        <div class="blob blob-1" style="opacity: 0.1;"></div>
+        <div class="container" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 4rem;">
+            <div class="fade-up">
+                <div class="service-icon" style="background: rgba(255,255,255,0.05); color: var(--accent);"><i
+                        class="fas fa-eye"></i></div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; color: white;">Our <span>Vision</span></h2>
+                <p style="color: #94a3b8; font-size: 1.1rem; line-height: 1.8;">To become a global leader in digital
+                    transformation by consistently delivering software that sets new benchmarks in elegance, usability,
+                    and technical excellence.</p>
+            </div>
+            <div class="fade-up">
+                <div class="service-icon" style="background: rgba(255,255,255,0.05); color: var(--primary);"><i
+                        class="fas fa-bullseye"></i></div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; color: white;">Our <span>Mission</span></h2>
+                <p style="color: #94a3b8; font-size: 1.1rem; line-height: 1.8;">To empower businesses of all sizes with
+                    scalable, secure, and user-centric software solutions that drive growth, efficiency, and lasting
+                    competitive advantage.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team & Engineers -->
+    <section class="features-section container">
+        <span class="section-tag">The Backbone</span>
+        <h2 class="section-title">Driven by <span>Expert Engineers</span></h2>
+
+        <div class="features-grid">
+            <div class="feature-box fade-up">
+                <div class="feature-icon-circle"><i class="fas fa-terminal"></i></div>
+                <h3>Senior Developers</h3>
+                <p>Our core team consists of senior engineers with 5+ years of personal experience in full-stack
+                    development.</p>
+            </div>
+            <div class="feature-box fade-up">
+                <div class="feature-icon-circle"><i class="fas fa-palette"></i></div>
+                <h3>Creative UI/UX Designers</h3>
+                <p>We believe in the power of design. Our designers ensure your software looks premium and feels
+                    intuitive.</p>
+            </div>
+            <div class="feature-box fade-up">
+                <div class="feature-icon-circle"><i class="fas fa-vial"></i></div>
+                <h3>Quality Assurance</h3>
+                <p>Every product undergoes rigorous testing to ensure zero-bug deployments and maximum security.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section style="padding-bottom: 120px;">
+        <div class="container">
+            <div class="glass-card fade-up"
+                style="display: flex; flex-direction: column; align-items: center; text-align: center; border-color: var(--primary-light);">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Core <span>Values</span></h2>
+                <p style="max-width: 700px; margin-bottom: 3rem;">At ELEGANT, we are guided by values that ensure we
+                    deliver nothing but the best for our partners.</p>
+                <div class="features-grid" style="width: 100%;">
+                    <div style="background: #f8fafc; padding: 2rem; border-radius: 20px;">
+                        <h4 style="color: var(--primary); margin-bottom: 10px;">Integrity</h4>
+                        <p style="font-size: 0.9rem;">We believe in transparency and honesty in every project.</p>
+                    </div>
+                    <div style="background: #f8fafc; padding: 2rem; border-radius: 20px;">
+                        <h4 style="color: var(--primary); margin-bottom: 10px;">Innovation</h4>
+                        <p style="font-size: 0.9rem;">Always staying ahead with the latest technical trends.</p>
+                    </div>
+                    <div style="background: #f8fafc; padding: 2rem; border-radius: 20px;">
+                        <h4 style="color: var(--primary); margin-bottom: 10px;">Excellence</h4>
+                        <p style="font-size: 0.9rem;">Setting high standards for quality and performance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/logo.jpeg" alt="ELEGANT Logo" class="logo-img">
+                        <div class="logo-text">ELEGANT</div>
+                    </a>
+                    <p>We are a forward-thinking software company building world-class digital products and providing
+                        top-tier technical solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="service.html">Our Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="service.html">Web Development</a></li>
+                        <li><a href="service.html">Mobile Apps</a></li>
+                        <li><a href="service.html">POS Systems</a></li>
+                        <li><a href="service.html">E-Commerce</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p style="color: #94a3b8; margin-bottom: 20px;">Subscribe to get latest updates and news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 ELEGANT. All rights reserved.</p>
+                <div class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    <i class="fas fa-chevron-up"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot UI -->
+    <div id="ai-chat-window" class="chat-window">
+        <div class="chat-header">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <div class="bot-icon"><i class="fas fa-robot"></i></div>
+                <div>
+                    <h5 style="margin: 0; color: white;"><span class="bot-status-dot"></span>ELEGANT Assistant</h5>
+                    <small style="color: rgba(255,255,255,0.7);">Online - AI Support</small>
+                </div>
+            </div>
+            <button id="close-chat"
+                style="background: none; border: none; color: white; cursor: pointer; font-size: 1.2rem;">&times;</button>
+        </div>
+        <div class="chat-body" id="chat-messages">
+            <div class="bot-bubble">Hello! I'm your ELEGANT assistant. How can I help you with our services today?</div>
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Ask about services, pricing, or company...">
+            <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
